@@ -1,35 +1,32 @@
-# 👋 Hi, I'm Pestermess
-
-I'm a home lab enthusiast who enjoys building, breaking, and documenting self hosted infrastructure. Most of my time is spent experimenting with Linux, networking, Docker, virtualization, and automation while sharing what I learn.
-
-## 🔭 Current Focus
-
-- 🖥️ Building and improving my home lab
-- 🐳 Self hosting with Docker
-- 🌐 Learning networking and infrastructure
-- ⚙️ Automating repetitive tasks
-- 📝 Writing guides for [pestermess.dev](https://pestermess.dev)
-
-## 🛠️ Technologies
-
-- Linux
-- Docker
-- Proxmox
-- Git
-- Bash
-- PowerShell
-- Networking
-
-## 📌 Featured Projects
-
-> Coming soon! I'm currently working on documenting my home lab and publishing my projects.
-
-## 🌐 Connect with Me
-
-- 🌍 Website: https://pestermess.dev
-- 📺 YouTube: https://youtube.com/@PesterMess
-- 🐦 X: https://x.com/PesterMess
-
+# 👋 Hey, I’m Pestermess
+This is where I tinker, break things, fix them (usually), and document the journey. Most of what you’ll find here comes straight from my home lab: real experiments, real mistakes, and real solutions as I dig deeper into Linux, networking, Docker, and automation.
+## 💡 Tech Tips Profile
+I like sharing bite-sized tips that come from hands-on experience, not theory. Expect things like:
+- 🐧 Linux shortcuts, quirks, and command-line habits I actually use  
+- 🐳 Docker setups that make self-hosting smoother (and less painful)  
+- 🌐 Networking concepts explained the way I wish I learned them  
+- ⚙️ Automation ideas that cut down repetitive work  
+- 🖥️ Home lab tweaks that make everything run just a bit better  
+Nothing overly polished, just practical stuff that works.
+## 🚧 What I'm Working On
+- 🖥️ Growing and refining my home lab setup  
+- 🐳 Running more services through Docker  
+- 🌐 Getting a stronger grip on networking and infrastructure  
+- ⚙️ Finding smarter ways to automate everyday tasks  
+- 📝 Writing it all down at **pestermess.dev**
+## 🧰 Interests
+- Linux  
+- Self Hosting  
+- Docker  
+- Proxmox  
+- Networking  
+- Automation  
+- Open Source  
+## 📂 Projects
+I’m slowly turning my experiments into documented projects here. It’s a work in progress, just like everything else I build.
+## 🌐 Find Me
+- 🌍 Website: https://pestermess.dev  
+- 📺 YouTube: https://youtube.com/@PesterMess  
+- 🐦 X: https://x.com/PesterMess  
 ---
-
-> *Learning by building, breaking, and documenting.*
+> *Learn by doing. Improve by breaking things.*
